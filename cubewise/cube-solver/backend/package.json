@@ -1,0 +1,17 @@
+{
+  "name": "cube-solver-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Rubik's cube solving API: beginner, CFOP and Kociemba two-phase solvers",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "cubejs": "^1.3.2",
+    "express": "^4.21.2"
+  }
+}
